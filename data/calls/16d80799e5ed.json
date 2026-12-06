@@ -1,0 +1,428 @@
+{
+  "id": "16d80799e5ed",
+  "createdAt": "2026-12-05T14:55:18.523Z",
+  "updatedAt": "2026-12-05T14:55:44.953Z",
+  "source": "upload",
+  "isSample": false,
+  "fileName": "WhatsApp Audio 2026-12-05 at 19.19.33.mp3",
+  "mimeType": "audio/mpeg",
+  "sizeBytes": 175323,
+  "durationSec": 21.82,
+  "audioFile": "16d80799e5ed.mp3",
+  "audioDeleted": false,
+  "status": "done",
+  "stage": "done",
+  "stages": [
+    {
+      "stage": "uploading",
+      "startedAt": "2026-12-05T14:55:18.523Z",
+      "endedAt": "2026-12-05T14:55:18.523Z",
+      "ok": true
+    },
+    {
+      "stage": "transcribing",
+      "startedAt": "2026-12-05T14:55:18.531Z",
+      "endedAt": "2026-12-05T14:55:22.088Z",
+      "ok": true
+    },
+    {
+      "stage": "identifying_speakers",
+      "startedAt": "2026-12-05T14:55:22.088Z",
+      "endedAt": "2026-12-05T14:55:30.665Z",
+      "ok": true
+    },
+    {
+      "stage": "analysing",
+      "startedAt": "2026-12-05T14:55:30.665Z",
+      "endedAt": "2026-12-05T14:55:44.942Z",
+      "ok": true
+    },
+    {
+      "stage": "generating_decision",
+      "startedAt": "2026-12-05T14:55:44.942Z",
+      "endedAt": "2026-12-05T14:55:44.951Z",
+      "ok": true
+    }
+  ],
+  "reviewHistory": [],
+  "transcript": {
+    "language": "Tamil",
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.528,
+        "end": 2.688,
+        "speakerLabel": "S1",
+        "role": "DRIVER",
+        "text": "Hello madam location vandachu madam",
+        "overlap": false,
+        "unclear": false
+      },
+      {
+        "id": 2,
+        "start": 4.968,
+        "end": 9.948,
+        "speakerLabel": "S2",
+        "role": "CUSTOMER",
+        "text": "Sir oru 10 to 15 minutes wait panna mudiyuma sir?",
+        "overlap": false,
+        "unclear": false
+      },
+      {
+        "id": 3,
+        "start": 10.638,
+        "end": 14.368,
+        "speakerLabel": "S1",
+        "role": "DRIVER",
+        "text": "Madam 10 to 15 minutes romba adhigam madam",
+        "overlap": false,
+        "unclear": false
+      },
+      {
+        "id": 4,
+        "start": 15.698,
+        "end": 20.358,
+        "speakerLabel": "S2",
+        "role": "CUSTOMER",
+        "text": "Sir appo na cancel panniduren sir",
+        "overlap": false,
+        "unclear": false
+      }
+    ],
+    "quality": {
+      "overall": "good",
+      "notes": [],
+      "cutOff": false
+    },
+    "provider": "openrouter",
+    "model": "google/gemini-3.1-flash-lite",
+    "speakers": [
+      {
+        "label": "S1",
+        "role": "DRIVER",
+        "confidence": 0.7,
+        "cues": [
+          "\"Hello madam location vandachu madam\" (asks for the pickup location, as a driver trying to find the rider)",
+          "\"Madam 10 to 15 minutes romba adhigam madam\" (responds to the wait request by saying it is too long)"
+        ]
+      },
+      {
+        "label": "S2",
+        "role": "CUSTOMER",
+        "confidence": 0.7,
+        "cues": [
+          "\"Sir oru 10 to 15 minutes wait panna mudiyuma sir?\" (asks whether the driver can wait, as a rider with a delayed pickup)",
+          "\"Sir appo na cancel panniduren sir\" (says they will cancel the booking, which is a customer action)"
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "analysis": {
+    "result": {
+      "speaker_identification": {
+        "speaker_1": {
+          "role": "DRIVER",
+          "confidence": 0.9,
+          "evidence": "S1 says 'location vandachu' (has arrived at the location) and responds to the customer's wait request, consistent with a driver at pickup."
+        },
+        "speaker_2": {
+          "role": "CUSTOMER",
+          "confidence": 0.9,
+          "evidence": "S2 asks the driver to wait 10 to 15 minutes and then says they will cancel, consistent with a customer waiting for a ride."
+        },
+        "speaker_3": null
+      },
+      "conversation_summary": "The driver reports arriving at the location. The customer asks the driver to wait another 10 to 15 minutes. The driver says that is too long. The customer then says they will cancel. No fare dispute or extra payment is mentioned, and no cancellation is confirmed in the call.",
+      "booking_context": {
+        "ride_acceptance_established": "YES",
+        "displayed_fare": null,
+        "displayed_fare_source": "UNKNOWN",
+        "extra_fare_requested": null,
+        "extra_fare_requested_by": "NONE"
+      },
+      "cancellation_analysis": {
+        "cancellation_initiated_by": "CUSTOMER",
+        "root_cause_party": "CUSTOMER",
+        "cancellation_suggestion_by": "CUSTOMER",
+        "actual_cancellation_by": "UNKNOWN",
+        "actual_cancellation_confirmed": "UNKNOWN",
+        "root_cause_category": "CUSTOMER_REQUESTED_ADDITIONAL_WAITING_TIME",
+        "root_cause_explanation": "The customer asked the driver, who had already arrived, to wait 10 to 15 more minutes. The driver said this was too long but did not refuse the ride or ask for cancellation. The customer then said they would cancel, so the customer's request caused the cancellation situation."
+      },
+      "responsibility": {
+        "responsible_party": "CUSTOMER",
+        "reasoning": "The driver reports having arrived. The customer's request for an extra 10 to 15 minutes started the disagreement, and the driver did not refuse the ride or ask for cancellation. The customer then said they would cancel.",
+        "supporting_evidence": [
+          {
+            "speaker": "CUSTOMER",
+            "timestamp": "00:00:05",
+            "original_statement": "Sir oru 10 to 15 minutes wait panna mudiyuma sir?",
+            "interpretation": "Can you wait 10 to 15 minutes, sir?",
+            "relevance": "The customer introduced the extra waiting request that began the disagreement."
+          },
+          {
+            "speaker": "DRIVER",
+            "timestamp": "00:00:11",
+            "original_statement": "Madam 10 to 15 minutes romba adhigam madam",
+            "interpretation": "Madam, 10 to 15 minutes is too much.",
+            "relevance": "The driver objected to the waiting time but did not refuse the ride or ask for cancellation."
+          },
+          {
+            "speaker": "CUSTOMER",
+            "timestamp": "00:00:16",
+            "original_statement": "Sir appo na cancel panniduren sir",
+            "interpretation": "Then I will cancel, sir.",
+            "relevance": "The customer independently proposed cancellation after the driver objected to the extra waiting."
+          }
+        ],
+        "contradictory_evidence": [
+          {
+            "speaker": "DRIVER",
+            "timestamp": "00:00:01",
+            "original_statement": "Hello madam location vandachu madam",
+            "interpretation": "Hello madam, I have arrived at the location.",
+            "relevance": "The arrival is driver-reported only. If the pickup location were wrong, responsibility could change."
+          }
+        ],
+        "missing_information": [
+          "Booking record confirming the ride was accepted and the pickup location",
+          "Whether the driver was at the correct pickup point (C1)",
+          "Whether the customer actually pressed Cancel and who cancelled in the system",
+          "Full waiting-time policy details beyond W1 (only the 5-minute no-show rule is in the policy)"
+        ],
+        "unverified_claims": [
+          "Driver says he has reached the pickup location"
+        ]
+      },
+      "penalty_eligibility": {
+        "status": "PENDING_VERIFICATION",
+        "policy_rules": [
+          "C4"
+        ],
+        "verification_needed": [
+          "No booking record: check that the ride was accepted and who actually cancelled.",
+          "Pickup location verification (C1)",
+          "Waiting-time policy for customer requests (W1 covers only driver no-show waiting)"
+        ],
+        "explanation": "The conversation points to the customer, but no booking record or cancellation log is available to verify acceptance or the cancellation."
+      },
+      "penalty_recommendation": {
+        "recommended_action": "No penalty for now, pending verification",
+        "recommended_party": "NONE",
+        "policy_verification_required": true,
+        "human_review_required": true,
+        "explanation": "Responsibility is conversationally assigned to the customer, but penalty eligibility is pending booking and cancellation verification, and a human reviewer must confirm any penalty (P1)."
+      },
+      "overall_confidence": 0.8
+    },
+    "aiOriginal": {
+      "speaker_identification": {
+        "speaker_1": {
+          "role": "DRIVER",
+          "confidence": 0.9,
+          "evidence": "S1 says 'location vandachu' (has arrived at the location) and responds to the customer's wait request, consistent with a driver at pickup."
+        },
+        "speaker_2": {
+          "role": "CUSTOMER",
+          "confidence": 0.9,
+          "evidence": "S2 asks the driver to wait 10 to 15 minutes and then says they will cancel, consistent with a customer waiting for a ride."
+        },
+        "speaker_3": null
+      },
+      "conversation_summary": "The driver reports arriving at the location. The customer asks the driver to wait another 10 to 15 minutes. The driver says that is too long. The customer then says they will cancel. No fare dispute or extra payment is mentioned, and no cancellation is confirmed in the call.",
+      "booking_context": {
+        "ride_acceptance_established": "YES",
+        "displayed_fare": null,
+        "displayed_fare_source": "UNKNOWN",
+        "extra_fare_requested": null,
+        "extra_fare_requested_by": "NONE"
+      },
+      "cancellation_analysis": {
+        "cancellation_initiated_by": "CUSTOMER",
+        "root_cause_party": "CUSTOMER",
+        "cancellation_suggestion_by": "CUSTOMER",
+        "actual_cancellation_by": "UNKNOWN",
+        "actual_cancellation_confirmed": "UNKNOWN",
+        "root_cause_category": "CUSTOMER_REQUESTED_ADDITIONAL_WAITING_TIME",
+        "root_cause_explanation": "The customer asked the driver, who had already arrived, to wait 10 to 15 more minutes. The driver said this was too long but did not refuse the ride or ask for cancellation. The customer then said they would cancel, so the customer's request caused the cancellation situation."
+      },
+      "responsibility": {
+        "responsible_party": "CUSTOMER",
+        "reasoning": "The driver reports having arrived. The customer's request for an extra 10 to 15 minutes started the disagreement, and the driver did not refuse the ride or ask for cancellation. The customer then said they would cancel.",
+        "supporting_evidence": [
+          {
+            "speaker": "CUSTOMER",
+            "timestamp": "00:00:05",
+            "original_statement": "Sir oru 10 to 15 minutes wait panna mudiyuma sir?",
+            "interpretation": "Can you wait 10 to 15 minutes, sir?",
+            "relevance": "The customer introduced the extra waiting request that began the disagreement."
+          },
+          {
+            "speaker": "DRIVER",
+            "timestamp": "00:00:11",
+            "original_statement": "Madam 10 to 15 minutes romba adhigam madam",
+            "interpretation": "Madam, 10 to 15 minutes is too much.",
+            "relevance": "The driver objected to the waiting time but did not refuse the ride or ask for cancellation."
+          },
+          {
+            "speaker": "CUSTOMER",
+            "timestamp": "00:00:16",
+            "original_statement": "Sir appo na cancel panniduren sir",
+            "interpretation": "Then I will cancel, sir.",
+            "relevance": "The customer independently proposed cancellation after the driver objected to the extra waiting."
+          }
+        ],
+        "contradictory_evidence": [
+          {
+            "speaker": "DRIVER",
+            "timestamp": "00:00:01",
+            "original_statement": "Hello madam location vandachu madam",
+            "interpretation": "Hello madam, I have arrived at the location.",
+            "relevance": "The arrival is driver-reported only. If the pickup location were wrong, responsibility could change."
+          }
+        ],
+        "missing_information": [
+          "Booking record confirming the ride was accepted and the pickup location",
+          "Whether the driver was at the correct pickup point (C1)",
+          "Whether the customer actually pressed Cancel and who cancelled in the system",
+          "Full waiting-time policy details beyond W1 (only the 5-minute no-show rule is in the policy)"
+        ],
+        "unverified_claims": [
+          "Driver says he has reached the pickup location"
+        ]
+      },
+      "penalty_eligibility": {
+        "status": "PENDING_VERIFICATION",
+        "policy_rules": [
+          "C4"
+        ],
+        "verification_needed": [
+          "Booking record: was the ride accepted?",
+          "Cancellation log: who actually cancelled?",
+          "Pickup location verification (C1)",
+          "Waiting-time policy for customer requests (W1 covers only driver no-show waiting)"
+        ],
+        "explanation": "The conversation points to the customer, but no booking record or cancellation log is available to verify acceptance or the cancellation."
+      },
+      "penalty_recommendation": {
+        "recommended_action": "No penalty for now, pending verification",
+        "recommended_party": "NONE",
+        "policy_verification_required": true,
+        "human_review_required": true,
+        "explanation": "Responsibility is conversationally assigned to the customer, but penalty eligibility is pending booking and cancellation verification, and a human reviewer must confirm any penalty (P1)."
+      },
+      "overall_confidence": 0.8
+    },
+    "decision": "CUSTOMER_RESPONSIBLE",
+    "customerPenalty": false,
+    "driverPenalty": false,
+    "humanReviewRequired": false,
+    "reviewReasons": [],
+    "speakerChecks": [
+      {
+        "label": "S1",
+        "transcriptRole": "DRIVER",
+        "analysisRole": "DRIVER",
+        "agrees": true
+      },
+      {
+        "label": "S2",
+        "transcriptRole": "CUSTOMER",
+        "analysisRole": "CUSTOMER",
+        "agrees": true
+      }
+    ],
+    "existingRule": {
+      "penalisedParty": "UNKNOWN",
+      "source": "UNKNOWN",
+      "differsFromNew": false,
+      "note": "It is not known who pressed Cancel, so the old rule cannot be applied."
+    },
+    "penaltyEligibility": {
+      "status": "PENDING_VERIFICATION",
+      "pendingParty": "CUSTOMER",
+      "bookingVerified": false,
+      "validPolicyRules": [
+        "C4"
+      ],
+      "invalidPolicyRules": [],
+      "verificationNeeded": [
+        "No booking record: check that the ride was accepted and who actually cancelled.",
+        "Pickup location verification (C1)",
+        "Waiting-time policy for customer requests (W1 covers only driver no-show waiting)"
+      ]
+    },
+    "evidenceChecks": [
+      {
+        "list": "supporting",
+        "index": 0,
+        "verified": true,
+        "matchedSegmentId": 2,
+        "reason": "Matches the transcript."
+      },
+      {
+        "list": "supporting",
+        "index": 1,
+        "verified": true,
+        "matchedSegmentId": 3,
+        "reason": "Matches the transcript."
+      },
+      {
+        "list": "supporting",
+        "index": 2,
+        "verified": true,
+        "matchedSegmentId": 4,
+        "reason": "Matches the transcript."
+      },
+      {
+        "list": "contradictory",
+        "index": 0,
+        "verified": true,
+        "matchedSegmentId": 1,
+        "reason": "Matches the transcript."
+      }
+    ],
+    "validationNotes": [],
+    "forcedReview": false,
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "Amazon Bedrock",
+    "createdAt": "2026-12-05T14:55:44.951Z",
+    "piiRedacted": true
+  },
+  "usage": [
+    {
+      "stage": "transcribing",
+      "models": [
+        "google/gemini-3.1-flash-lite"
+      ],
+      "calls": 1,
+      "inputTokens": 1307,
+      "outputTokens": 345,
+      "costUsd": 0.000981,
+      "ms": 3555
+    },
+    {
+      "stage": "identifying_speakers",
+      "models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "calls": 1,
+      "inputTokens": 853,
+      "outputTokens": 923,
+      "costUsd": 0.0005468,
+      "ms": 8576
+    },
+    {
+      "stage": "analysing",
+      "models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "calls": 1,
+      "inputTokens": 11813,
+      "outputTokens": 2863,
+      "costUsd": 0.0026128,
+      "ms": 14275
+    }
+  ]
+}

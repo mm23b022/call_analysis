@@ -1,0 +1,12 @@
+{"at":"2026-12-05T14:37:38.868Z","action":"uploaded","callId":"b8dc20167746","sizeBytes":175323}
+{"at":"2026-12-05T14:38:14.089Z","action":"analysis_failed","callId":"b8dc20167746","stage":"transcribing","kind":"network"}
+{"at":"2026-12-05T14:38:58.412Z","action":"analysis_failed","callId":"b8dc20167746","stage":"transcribing","kind":"network"}
+{"at":"2026-12-05T14:39:37.084Z","action":"uploaded","callId":"4b739eda2aae","sizeBytes":206427}
+{"at":"2026-12-05T14:40:12.393Z","action":"analysis_failed","callId":"4b739eda2aae","stage":"transcribing","kind":"network"}
+{"at":"2026-12-05T14:52:19.937Z","action":"uploaded","callId":"26f596d992c7","sizeBytes":175323}
+{"at":"2026-12-05T14:52:55.142Z","action":"analysis_failed","callId":"26f596d992c7","stage":"transcribing","kind":"network"}
+{"at":"2026-12-05T14:54:46.526Z","action":"delete","callId":"26f596d992c7","reason":"deleted by user"}
+{"at":"2026-12-05T14:54:50.440Z","action":"delete","callId":"4b739eda2aae","reason":"deleted by user"}
+{"at":"2026-12-05T14:55:06.296Z","action":"delete","callId":"b8dc20167746","reason":"deleted by user"}
+{"at":"2026-12-05T14:55:18.524Z","action":"uploaded","callId":"16d80799e5ed","sizeBytes":175323}
+{"at":"2026-12-05T14:55:44.954Z","action":"analysed","callId":"16d80799e5ed","decision":"CUSTOMER_RESPONSIBLE","rootCause":"CUSTOMER_REQUESTED_ADDITIONAL_WAITING_TIME","initiatedBy":"CUSTOMER","oldRulePenalised":"UNKNOWN","corrected":false,"confidence":0.8,"forcedReview":false,"model":"anthropic/claude-haiku-5.5"}
