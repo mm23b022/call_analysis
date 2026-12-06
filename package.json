@@ -1,0 +1,13 @@
+{
+  "name": "call-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-assisted customer–driver cancellation call analysis with human review",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix web",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --prefix web && npm run typecheck --prefix server",
+    "start": "npm start --prefix server",
+    "test:samples": "npm run test:samples --prefix server --"
+  }
+}
